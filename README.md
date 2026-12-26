@@ -90,7 +90,7 @@ C++ and TypeScript do most of the work, Python handles training and scripts, and
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-zhonglike-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zhonglike)
 
 [![X](https://img.shields.io/badge/X-%40wocaoleXyoubing-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/wocaoleXyoubing)
-[![Douyin](https://img.shields.io/badge/Douyin-zhonglike-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.douyin.com/user/MS4wLjABAAAA5J8q0yjNvN2gPwe9WgMGsHBjkQOs_iPEKVBcFobpgQyBSyikwbABUDuaGJC1pIXg)
+[![Douyin](https://img.shields.io/badge/Douyin-%E5%8F%AF%E7%88%B1%E7%9A%84%E7%A1%AC%E5%B8%811145-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.douyin.com/user/MS4wLjABAAAA5J8q0yjNvN2gPwe9WgMGsHBjkQOs_iPEKVBcFobpgQyBSyikwbABUDuaGJC1pIXg)
 
 [![Afdian](https://img.shields.io/badge/Afdian-zhonglike-946CE6?style=for-the-badge)](https://afdian.com/a/zhonglike)
 [![Website](https://img.shields.io/badge/zhonglike.tech-111111?style=for-the-badge)](https://zhonglike.tech)
