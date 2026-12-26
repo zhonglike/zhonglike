@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:3a3a3a&height=180&section=header&text=zhonglike&fontSize=64&fontColor=ffffff&animation=fadeIn&desc=在大连写代码%20·%20做游戏引擎%20·%20养神经网络&descSize=16&descAlignY=72" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:3a3a3a&height=180&section=header&text=zhonglike&fontSize=64&fontColor=ffffff&animation=fadeIn&desc=写代码%20·%20做游戏引擎%20·%20养神经网络&descSize=16&descAlignY=72" width="100%"/>
 
 [![No Claude](https://raw.githubusercontent.com/CyberJoy1995/no-claude/main/badge.svg)](https://github.com/CyberJoy1995/no-claude) [![No Claude](https://noclaude.spacepixel.cn/badge/s/3.svg)](https://noclaude.spacepixel.cn/s/3) · [拒绝 Anthropic 训练声明](https://github.com/CyberJoy1995/no-claude/blob/v0.1.0-preview.1/NO-CLAUDE.md)
 
@@ -10,7 +10,7 @@
 
 ### 你好 <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="24"/>
 
-坐标大连，独立开发者。平时主要在折腾三件事：**游戏引擎、AI 模型、还有各种让生活方便一点的小工具**（Android 和 Windows 上比较多）。
+独立开发者。平时主要在折腾三件事：**游戏引擎、AI 模型、还有各种让生活方便一点的小工具**（Android 和 Windows 上比较多）。
 
 我不太喜欢把东西说得太满。仓库里写着「未开发完成」的，就是真的没写完；能跑的我会写清楚能跑到哪一步。做出来、能用、开心，就是这么简单。
 
